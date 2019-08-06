@@ -1,1 +1,1 @@
-[고고]<http://naver.me/xPOmpXAg>{: target="_blank"}
+[Link to Google](https://www.google.com/){: target="_blank"}
