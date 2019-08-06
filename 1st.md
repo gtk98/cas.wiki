@@ -1,1 +1,1 @@
-[고고](http://naver.me/xPOmpXAg){:target="_blank"}
+[고고](http://naver.me/xPOmpXAg)
